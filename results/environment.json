@@ -1,0 +1,15 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "os": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "torch": "2.10.0+cpu",
+  "torchvision": "0.25.0+cpu",
+  "device": "cpu",
+  "cpu_cores": 5,
+  "ram_bytes": 6236844032,
+  "cuda": null,
+  "gpu_count": 0,
+  "gpu": null,
+  "gpu_bytes": null,
+  "bf16": false,
+  "mps": false
+}

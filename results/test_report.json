@@ -1,0 +1,86 @@
+[
+  {
+    "name": "stable softmax",
+    "status": "PASS",
+    "seconds": 0.0001769309999986035,
+    "error": ""
+  },
+  {
+    "name": "manual dense / finite difference / autograd",
+    "status": "PASS",
+    "seconds": 0.012786774999995032,
+    "error": ""
+  },
+  {
+    "name": "convolution backward",
+    "status": "PASS",
+    "seconds": 0.0018834520000154953,
+    "error": ""
+  },
+  {
+    "name": "pooling",
+    "status": "PASS",
+    "seconds": 0.0014418099999886635,
+    "error": ""
+  },
+  {
+    "name": "optimizer equivalence",
+    "status": "PASS",
+    "seconds": 0.007999864999987949,
+    "error": ""
+  },
+  {
+    "name": "attention equivalence",
+    "status": "PASS",
+    "seconds": 0.00698573700000793,
+    "error": ""
+  },
+  {
+    "name": "tiny overfit",
+    "status": "PASS",
+    "seconds": 0.0536594399999899,
+    "error": ""
+  },
+  {
+    "name": "checkpoint round trip",
+    "status": "PASS",
+    "seconds": 0.012729360000008683,
+    "error": ""
+  },
+  {
+    "name": "MLP forward/backward",
+    "status": "PASS",
+    "seconds": 0.006297380000006569,
+    "error": ""
+  },
+  {
+    "name": "CNN forward/backward",
+    "status": "PASS",
+    "seconds": 0.011048503000012033,
+    "error": ""
+  },
+  {
+    "name": "ResNet forward/backward",
+    "status": "PASS",
+    "seconds": 0.040567404000000806,
+    "error": ""
+  },
+  {
+    "name": "ViT forward/backward",
+    "status": "PASS",
+    "seconds": 0.011136236999988114,
+    "error": ""
+  },
+  {
+    "name": "Mixer forward/backward",
+    "status": "PASS",
+    "seconds": 0.007471413999979859,
+    "error": ""
+  },
+  {
+    "name": "Efficient forward/backward",
+    "status": "PASS",
+    "seconds": 0.025031148000010717,
+    "error": ""
+  }
+]

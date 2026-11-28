@@ -1,0 +1,17 @@
+[
+  {
+    "experiment": "Real dataset acquisition and training",
+    "status": "Skipped",
+    "reason": "Offline correctness mode"
+  },
+  {
+    "experiment": "Convolution, attention, inference and gradient-flow microbenchmarks",
+    "status": "Completed",
+    "reason": "Synthetic inputs; no dataset accuracy"
+  },
+  {
+    "experiment": "Architecture training, robustness, representation, ablations and official test",
+    "status": "Skipped",
+    "reason": "Offline mode: no real datasets accessed"
+  }
+]
